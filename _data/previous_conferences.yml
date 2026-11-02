@@ -1,8 +1,8 @@
 # Previous VLSI-SoC Conferences
 conferences:
-  - city: "TBA"
+  - city: "Beijing"
     year: 2027
-    country: "TBA"
+    country: "China"
     highlight: true  # Current conference
 
   - city: "Limassol"

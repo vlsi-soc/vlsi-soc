@@ -18,7 +18,7 @@
           {% if site.data.conference.location == "TBA" %}
           <br />Location and dates to be announced.
           {% else %}
-          <br />{{ site.data.conference.location }}, {{ site.data.conference.dates }}, {{ site.data.conference.venue }}.
+          <br />{{ site.data.conference.location }}{% if site.data.conference.dates != "TBA" %}, {{ site.data.conference.dates }}{% endif %}{% if site.data.conference.venue != "TBA" %}, {{ site.data.conference.venue }}{% endif %}{% if site.data.conference.dates == "TBA" %}. Dates to be announced{% endif %}.
           {% endif %}
         </p>
         <p class="txtcenter card-margin" style="margin-top:14px">

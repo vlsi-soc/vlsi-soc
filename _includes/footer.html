@@ -4,6 +4,9 @@
       <div class="col-md-4 txtcenter">
         <h5 class="ops-tt c-white">CONTACTS</h5>
         <br />
+        {% if site.data.contacts.contacts.size == 0 %}
+        <p class="ops-2t c-gray">To be announced</p>
+        {% endif %}
         {% for contact in site.data.contacts.contacts %}
         <i class="fa fa-user same-line c-white" aria-hidden="true"></i>
         <p class="ops-2t c-gray same-line" style="color:#F8CF5F !important;"> {{ contact.name }}</p>
