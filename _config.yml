@@ -10,6 +10,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - MAINTAINING.md
+  - templates
 
 # Collections
 collections:

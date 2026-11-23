@@ -2,6 +2,8 @@
 
 Official website of the IFIP/IEEE International Conference on Very Large Scale Integration SoC (VLSI-SoC), served at https://vlsi-soc.com.
 
+For day-to-day maintenance (editing content, the program, the yearly cycle, publishing), see [`MAINTAINING.md`](MAINTAINING.md).
+
 Past editions are archived as static snapshots under `/<year>/` (e.g. `2026/` → https://vlsi-soc.com/2026/).
 
 ## Quick Start for local setup
