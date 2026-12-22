@@ -4,4 +4,95 @@ roles:
   - title: "GENERAL CHAIRS"
     key: "general_chairs"
     members:
-      - name: "To be announced"
+      - name: "Yue ZHANG"
+        affiliation: "Beihang University, CN"
+      - name: "Chi-Ying TSUI"
+        affiliation: "HKUST, HK"
+
+  - title: "PROGRAM CHAIRS"
+    key: "program_chairs"
+    members:
+      - name: "Amara AMARA"
+        affiliation: "Beihang University, CN"
+      - name: "Aida Todri-Sanial"
+        affiliation: "TU/e, NL"
+      - name: "Yuanqing CHENG"
+        affiliation: "Beihang University, CN"
+
+  - title: "PUBLICATION CHAIRS"
+    key: "publication_chairs"
+    members:
+      - name: "Enrico FRACCAROLI"
+        affiliation: "University of Verona, IT"
+      - name: "Wei ZHANG"
+        affiliation: "HKUST, HK"
+
+  - title: "SPECIAL SESSION CHAIRS"
+    key: "special_session_chairs"
+    members:
+      - name: "Guangyu SUN"
+        affiliation: "Peking University, CN"
+      - name: "Seokhyeong KANG"
+        affiliation: "POSTECH, KR"
+
+  - title: "TUTORIAL CHAIRS"
+    key: "tutorial_chairs"
+    members:
+      - name: "Chenchen LIU"
+        affiliation: "Beihang University, CN"
+      - name: "Vasilis PAVLIDIS"
+        affiliation: "AUTH, GR"
+
+  - title: "PHD & STUDENT FORUM CHAIRS"
+    key: "phd_student_forum_chairs"
+    members:
+      - name: "Guannan GUO"
+        affiliation: "Peking University, CN"
+      - name: "Leticia Maria Bolzani Pöhls"
+        affiliation: "IHP, DE"
+
+  - title: "AWARD CHAIRS"
+    key: "award_chairs"
+    members:
+      - name: "Victor GRIMBLATT"
+        affiliation: "Synopsys, CH"
+      - name: "Ibrahim ELFADEL"
+        affiliation: "Khalifa University, UAE"
+
+  - title: "INDUSTRIAL CHAIRS"
+    key: "industrial_chairs"
+    members:
+      - name: "Yu HUANG"
+        affiliation: "Huawei, CN"
+      - name: "Wenliang DAI"
+        affiliation: "Xpeedic, CN"
+
+  - title: "PANEL CHAIRS"
+    key: "panel_chairs"
+    members:
+      - name: "Jie HAN"
+        affiliation: "University of Alberta, CA"
+      - name: "Bing LI"
+        affiliation: "Technische Universität Ilmenau, DE"
+
+  - title: "PUBLICITY CHAIRS"
+    key: "publicity_chairs"
+    members:
+      - name: "Graziano PRAVADELLI"
+        affiliation: "University of Verona, IT"
+      - name: "Zhou JIN"
+        affiliation: "Zhejiang University, CN"
+
+  - title: "FINANCE CHAIRS"
+    key: "finance_chairs"
+    members:
+      - name: "Wei JIANG"
+        affiliation: "UESTC, CN"
+
+  - title: "LOCAL & REGISTRATION CHAIRS"
+    key: "local_registration_chairs"
+    members:
+      - name: "Jie ZHANG"
+        affiliation: "Beihang University, CN"
+      - name: "Zhufei CHU"
+        affiliation: "Ningbo University, CN"
