@@ -19,9 +19,9 @@ description: "Registration information and fees for VLSI-SoC 2026"
          <h1>Registration</h1>
       </div>
       <div class="com-content-article__body">
-         <p>Welcome to the registration site for the 34th IFIP/IEEE International Conference on Very Large Scale Integration Systems-on-Chip. Prior to registration, please make sure to book your hotel on time due to limited availability. In addition, please check the application request for a visa <a href="{{ '/travel.html' | relative_url }}#visa" rel="noopener">here</a>. The registration types are explained below.</p>
+         <p>Welcome to the registration site for the 35th IFIP/IEEE International Conference on Very Large Scale Integration Systems-on-Chip. Prior to registration, please make sure to book your hotel on time due to limited availability. In addition, please check the application request for a visa <a href="{{ '/travel.html' | relative_url }}#visa" rel="noopener">here</a>. The registration types are explained below.</p>
 
-         <h3>VLSI-SOC 2026 Registration</h3>
+         <h3>VLSI-SOC 2027 Registration</h3>
          <ul>
             <li><strong>Full Registration</strong>: Includes access to all sessions, symposium proceedings, Program Booklet, coffee breaks, lunches (Sunday Tutorials, Monday, Tuesday, and Wednesday), Welcome Reception (Monday), and Social Event (Tuesday).</li>
             <li><strong>Student Registration</strong>: Includes access to all sessions, symposium proceedings, Program Booklet, coffee breaks, lunches, and Welcome Reception. Social Event is included. A valid student card is required.</li>

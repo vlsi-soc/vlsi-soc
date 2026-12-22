@@ -4,25 +4,25 @@ categories:
     icon: "fa-clock"
     deadlines:
       - label: "Abstract registration"
-        date: "TBA"
+        date: "May 04, 2027"
       
       - label: "Full paper submission"
-        date: "TBA"
+        date: "May 11, 2027"
       
       - label: "Special session proposal"
-        date: "TBA"
+        date: "May 11, 2027"
       
       - label: "Notification of acceptance"
-        date: "TBA"
+        date: "June 29, 2027"
       
       - label: "Camera ready"
-        date: "TBA"
+        date: "July 20, 2027"
   
   - name: "PhD Contributions"
     icon: "fa-clock"
     deadlines:
       - label: "PhD & Student Forum submission"
-        date: "TBA"
+        date: "August 24, 2027"
       
       - label: "Notification of acceptance"
-        date: "TBA"
+        date: "September 06, 2027"

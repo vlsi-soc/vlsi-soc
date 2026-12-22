@@ -22,7 +22,7 @@ description: "VLSI-SoC Sponsorship Opportunities"
       <p>
         We are pleased to invite you to sponsor the <strong>{{ site.data.conference.edition_text }} IFIP/IEEE International Conference
         on Very Large Scale Integration SoC (<span class="nowrap">{{ site.data.conference.name }}</span>)</strong>, which will take place in
-        <strong>{{ site.data.conference.location }}</strong>, <strong>{{ site.data.conference.dates }} {{ site.data.conference.year }}</strong>. This prestigious
+        <strong>{{ site.data.conference.location }}</strong>, <strong>{{ site.data.conference.dates }}</strong>. This prestigious
         conference is a global forum for researchers, industry experts, and academics to engage in
         discussions on the latest trends in semiconductor design, System-on-Chip (SoC) technology,
         embedded systems, and beyond.
