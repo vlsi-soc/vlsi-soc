@@ -1,3 +1,23 @@
 # Carousel images for the slider
 # Each entry: src (e.g. "img/carousel/img1.jpg") and optional alt
-images: []
+images:
+  - src: "img/carousel/img1.jpg"
+    alt: "The Great Wall of China winding across green mountains near Beijing"
+
+  - src: "img/carousel/img2.jpg"
+    alt: "Aerial view of the Forbidden City in Beijing"
+
+  - src: "img/carousel/img3.jpg"
+    alt: "Beijing CBD skyline at dusk"
+
+  - src: "img/carousel/img4.jpg"
+    alt: "Corner tower of the Forbidden City by the moat"
+
+  - src: "img/carousel/img5.jpg"
+    alt: "Forbidden City corner tower framed by golden ginkgo leaves"
+
+  - src: "img/carousel/img6.jpg"
+    alt: "Tower of Buddhist Incense in the Summer Palace at sunset"
+
+  - src: "img/carousel/img7.jpg"
+    alt: "White Dagoba on Jade Flower Island in Beihai Park"
