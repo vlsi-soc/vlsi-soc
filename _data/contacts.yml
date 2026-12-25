@@ -1,2 +1,6 @@
 # Conference contact persons
-contacts: []
+contacts:
+  - name: "Conference Secretariat Joyce"
+    email: "vlsi-soc@youngac.cn"
+    phone: "+86-18512838157"
+    phone_display: "+86-18512838157"

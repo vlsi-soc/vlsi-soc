@@ -15,7 +15,7 @@ roles:
       - name: "Amara AMARA"
         affiliation: "Beihang University, China"
       - name: "Aida Todri-Sanial"
-        affiliation: "TU/e, NL"
+        affiliation: "TU/e, Netherlands"
       - name: "Yuanqing CHENG"
         affiliation: "Beihang University, China"
 
@@ -31,7 +31,7 @@ roles:
     key: "special_session_chairs"
     members:
       - name: "Guangyu SUN"
-        affiliation: "Peking University, CN"
+        affiliation: "Peking University, China"
       - name: "Seokhyeong KANG"
         affiliation: "POSTECH, Republic of Korea"
 
