@@ -22,7 +22,6 @@
         </div>
       </li>
 
-      {% if site.data.conference.show_full_nav %}
       <li class="nav-item dropdown {% if page.url contains 'submission' %}activex{% endif %}">
         <a class="nav-link ops" href="#" id="navbarDropdown" role="button"
           data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
@@ -35,6 +34,7 @@
         </div>
       </li>
 
+      {% if site.data.conference.show_full_nav %}
       <li class="nav-item dropdown {% if page.url contains 'specialsession' %}activex{% endif %}">
         <a class="nav-link ops" href="#" id="navbarDropdown" role="button"
           data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
