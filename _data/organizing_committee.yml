@@ -83,7 +83,7 @@ roles:
       - name: "Zhou JIN"
         affiliation: "Zhejiang University, China"
 
-  - title: "FINANCE CHAIRS"
+  - title: "FINANCE CHAIR"
     key: "finance_chairs"
     members:
       - name: "Wei JIANG"
