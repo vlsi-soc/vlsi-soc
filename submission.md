@@ -92,7 +92,7 @@ description: "Call for papers and submission guidelines for VLSI-SoC 2026"
             <div class="col-md-8" style="text-align:left;border-left: solid 1px #477ED2">
                <p class="ops-2t">Papers should present original research and industrial results not published or
                   submitted for publication in other forums. Electronic submission in PDF format to
-                  <a class="a-no ops" href="https://easychair.org/conferences/?conf=vlsisoc20270"> easychair VLSI-SOC
+                  <a class="a-no ops" href="[https://easychair.org/conferences/?conf=vlsisoc20270](https://easychair.org/conferences/?conf=ifipieeevlsisoc2027)"> easychair VLSI-SOC
                      2026 </a> website is required. The proceedings will be published by IEEE and will be made
                   available through IEEE Xplore.
                   A selection of the conference best papers will be invited to submit an extended version to be
