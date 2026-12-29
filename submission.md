@@ -92,7 +92,7 @@ description: "Call for papers and submission guidelines for VLSI-SoC 2026"
             <div class="col-md-8" style="text-align:left;border-left: solid 1px #477ED2">
                <p class="ops-2t">Papers should present original research and industrial results not published or
                   submitted for publication in other forums. Electronic submission in PDF format to
-                  <a class="a-no ops" href="https://easychair.org/conferences/?conf=ifipieeevlsisoc2026"> easychair VLSI-SOC
+                  <a class="a-no ops" href="https://easychair.org/conferences/?conf=vlsisoc20270"> easychair VLSI-SOC
                      2026 </a> website is required. The proceedings will be published by IEEE and will be made
                   available through IEEE Xplore.
                   A selection of the conference best papers will be invited to submit an extended version to be
@@ -167,7 +167,7 @@ description: "Call for papers and submission guidelines for VLSI-SoC 2026"
             </p>
             <p class="ops-2t txtcenter">
                Final papers must be submitted through the
-               <a class="a-no ops" href="https://easychair.org/conferences/?conf=ifipieeevlsisoc2026">EasyChair
+               <a class="a-no ops" href="https://easychair.org/conferences/?conf=vlsisoc20270">EasyChair
                   proceedings author role</a> for IFIP/IEEE VLSI-SoC 2026, after validation through IEEE PDF
                eXpress and completion of the IEEE electronic copyright form via the EasyChair/IEEE workflow. See
                the <a class="a-no ops" target="_blank" href="{{ '/docs/VLSI-SoC_2026_Camera-Ready_Instructions.pdf' | relative_url }}">full
