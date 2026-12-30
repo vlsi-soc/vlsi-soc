@@ -1,5 +1,9 @@
 # Conference News and Updates
 news_items:
+  - date: "December 30, 2026"
+    title: "Call for Papers Released"
+    content: "The official Call for Papers for VLSI-SoC 2027 is now available. <a href=\"/docs/vlsi-soc-2027-cfp.pdf\" target=\"_blank\">Download the CFP (PDF)</a> for topics, paper format and submission details. Abstract registration is due May 4, 2027; full papers and special session proposals are due May 11, 2027."
+
   - date: "December 22, 2026"
     title: "VLSI-SoC 2027 will be held in Beijing"
     content: "We are pleased to announce that VLSI-SoC 2027 will take place in Beijing, China, on September 26-29, 2027. Venue details will be announced soon."

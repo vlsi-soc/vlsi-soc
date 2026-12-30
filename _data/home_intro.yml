@@ -12,4 +12,4 @@ intro_columns:
       - class: "ops-t"
         content: "<b>VLSI-SoC 2026 in Limassol, Cyprus, is over.</b> Many thanks to all authors, speakers, session chairs, sponsors, and participants who made it a great event! The <a href=\"/2026/\">VLSI-SoC 2026 website</a> remains available in the archive."
       - class: "ops-t"
-        content: "<b>VLSI-SoC __YEAR__ will be held in Beijing, China, on September 26-29, 2027.</b> Stay tuned for the Call for Papers."
+        content: "<b>VLSI-SoC __YEAR__ will be held in Beijing, China, on September 26-29, 2027.</b> The Call for Papers is now available: <a href=\"/docs/vlsi-soc-2027-cfp.pdf\" target=\"_blank\">download the CFP (PDF)</a> and submit your paper before the <a href=\"#deadlines\">deadline</a>."

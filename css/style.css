@@ -1000,3 +1000,8 @@ table {
 .banner a:hover {
 	text-decoration: underline;
 }
+
+/* Keep the deadlines heading clear of the fixed top navigation bar when linked to */
+#deadlines {
+	scroll-margin-top: 80px;
+}
